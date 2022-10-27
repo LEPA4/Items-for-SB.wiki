@@ -16,6 +16,7 @@ Welcome to the Items wiki!
 * HARD - Currency
 * HARD - Auction house
 * HARD - Bazaar-Esque shop
+* Trading
 
 # Finished
 
