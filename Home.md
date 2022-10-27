@@ -1,6 +1,6 @@
 Welcome to the Items wiki!
 
-[Trello Project (IDK if this works LOL)](https://trello.com/b/3fV2Rqe7/sb-recreation)
+[Trello Project](https://trello.com/b/3fV2Rqe7/sb-recreation)
 
 # Things to complete
 
@@ -12,12 +12,10 @@ Welcome to the Items wiki!
 ## Later features
 
 * Crafting recipes
-* HARD - Sidebar
+* HARD - Sidebar - Check Trello for what it will show
 * HARD - Currency
 * HARD - Auction house
 * HARD - Bazaar-Esque shop
-* If mega survival - claim chunks
-* If skyblock - island
 
 # Finished
 
