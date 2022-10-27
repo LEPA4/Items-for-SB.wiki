@@ -7,7 +7,7 @@ Welcome to the Plugin's Wiki! Here you shall a lot of things.
 [[Roadmap|Roadmap]]
 
 
-## Basic Info
+## Basic Info:
 It's a Minecraft plugin for a Minecraft server. I'm still learning how spigot dev works which is why the code is pretty messy and un-optimized.
 
 ### Other Stuff
