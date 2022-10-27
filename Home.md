@@ -16,6 +16,8 @@ Welcome to the Items wiki!
 * HARD - Currency
 * HARD - Auction house
 * HARD - Bazaar-Esque shop
+* If mega survival - claim chunks
+* If skyblock - island
 
 # Finished
 
