@@ -2,13 +2,23 @@ Welcome to the Items wiki!
 
 [Trello Project (IDK if this works LOL)](https://trello.com/b/3fV2Rqe7/sb-recreation)
 
-Things to complete -->
+# Things to complete
 
-* Consume Items (Need to fix bug)
+## Features that will come soon
+
 * Create a "lunch box"
 * Finish _max stack_ system
 
-Finished -->
+## Later features
+
+* Crafting recipes
+* HARD - Sidebar
+* HARD - Currency
+* HARD - Auction house
+* HARD - Bazaar-Esque shop
+
+# Finished
 
 * Basic items system (unfinished max stack)
 * Create food items
+* Consume Items
