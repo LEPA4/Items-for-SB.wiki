@@ -4,12 +4,12 @@ Welcome to the Items wiki!
 
 # Things to complete
 
-## Features that will come soon
+## In progress / Started features
 
 * Create a "lunch box"
 * Finish _max stack_ system
 
-## Later features
+## Wanted features
 
 * Crafting recipes
 * HARD - Sidebar - Check Trello for what it will show
